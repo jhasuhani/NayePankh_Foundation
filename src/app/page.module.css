@@ -1,0 +1,254 @@
+.hero {
+  position: relative;
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  opacity: 0.45;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 31, 30, 0.88) 0%,
+    rgba(27, 94, 94, 0.65) 45%,
+    rgba(46, 117, 182, 0.45) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  padding: 4rem 0;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(244, 162, 97, 0.2);
+  color: var(--gold);
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(244, 162, 97, 0.3);
+}
+
+.title {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  font-weight: 800;
+  color: white;
+  line-height: 1.15;
+  max-width: 720px;
+  margin-bottom: 1.25rem;
+}
+
+.subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 560px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  color: white;
+}
+
+.stat strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.stat span {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.aboutSection {
+  background: var(--warm-white);
+}
+
+.aboutImage {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 4px solid rgba(244, 162, 97, 0.3);
+}
+
+.quoteBlock {
+  background: var(--gradient-hero);
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.quoteBlock blockquote {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-style: italic;
+  max-width: 800px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+.quoteBlock cite {
+  display: block;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+}
+
+.quoteBlock span {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.serviceCard {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.serviceCard:hover {
+  transform: translateY(-6px);
+}
+
+.serviceCard img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.serviceCard h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--teal);
+}
+
+[data-theme="dark"] .serviceCard h3 {
+  color: var(--gold);
+}
+
+.serviceCard p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: var(--shadow);
+}
+
+.teamSection {
+  background: linear-gradient(180deg, var(--cream) 0%, var(--warm-white) 100%);
+}
+
+.teamImageWrap {
+  position: relative;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.teamImageWrap img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.teamOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(26, 21, 18, 0.9));
+  color: white;
+  padding: 2rem;
+}
+
+.teamOverlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.ctaSection {
+  background: var(--gradient-hero);
+  color: white;
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.ctaSection h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+@media (max-width: 900px) {
+  .servicesGrid,
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .servicesGrid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
